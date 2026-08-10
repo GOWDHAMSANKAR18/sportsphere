@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tennis | SportSphere</title>
+<meta name="description" content="Tennis dashboard on SportSphere — teams, matches, results and standings.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="brand"><span class="mark"></span>Sport<span class="sphere">Sphere</span></a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle">
+    <label for="nav-toggle" class="hamburger" aria-label="Menu"><span></span><span></span><span></span></label>
+    <nav class="nav-links">
+      <a href="index.html">Home</a><a href="sports.html">Sports</a><a href="esports.html">Esports</a><a href="tournaments.html">Tournaments</a><a href="teams.html">Teams</a><a href="players.html">Players</a><a href="matches.html">Matches</a><a href="results.html">Results</a><a href="leaderboard.html">Leaderboard</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<div class="container breadcrumbs"><ol><li><a href="index.html">Home</a></li><li><a href="sports.html">Sports</a></li><li>Tennis</li></ol></div>
+<main>
+
+<section class="page-hero"><div class="hero-split"></div>
+  <div class="container">
+    <div class="eyebrow real">Real Sport</div>
+    <div class="card-visual cv-tennis" style="height:190px; margin:14px 0 20px;"><span class="fallback-label" style="font-size:26px;">Tennis</span></div>
+    <h1>Tennis Dashboard</h1>
+    <p class="desc" style="font-size:15px;">Tour-level singles — Grand Slam chases and week-to-week ranking battles.</p>
+  </div>
+</section>
+
+<section class="block tight">
+  <div class="container">
+    <div class="section-head"><div><div class="eyebrow real">Fixtures</div><h2>Live, Upcoming &amp; Recent</h2></div></div>
+    <div class="card-grid">
+      <div class="match-card live">
+  <div class="match-top"><span class="tourney">Grand Slam Series — Cascade Open</span><span class="badge badge-live"><span class="pulse"></span>Live</span></div>
+  <div class="teams-row">
+    <div class="team"><span class="dot-flag">N.</span>N. Kessler</div>
+    <div class="score">2 &ndash; 1</div>
+    <div class="team" style="justify-content:flex-end; text-align:right;">A. Voss<span class="dot-flag">A.</span></div>
+  </div>
+  <div style="font-family:var(--mono); font-size:12.5px; color:var(--text-dim);">In progress</div>
+  <div class="match-meta">
+    <span>Tennis</span><span>Aug 5, 2026</span><span>18:00 local</span><span>Rod Laver Arena</span>
+  </div>
+</div>
+      <div class="match-card">
+  <div class="match-top"><span class="tourney">Grand Slam Series — Cascade Open</span><span class="badge badge-upcoming">Upcoming</span></div>
+  <div class="teams-row">
+    <div class="team"><span class="dot-flag">M.</span>M. Lindqvist</div>
+    <span class="vs">VS</span>
+    <div class="team" style="justify-content:flex-end; text-align:right;">D. Herrera<span class="dot-flag">D.</span></div>
+  </div>
+  
+  <div class="match-meta">
+    <span>Tennis</span><span>Aug 9, 2026</span><span>16:00 local</span><span>Arthur Ashe Stadium</span>
+  </div>
+</div>
+      <div class="match-card">
+  <div class="match-top"><span class="tourney">Grand Slam Series — Cascade Open</span><span class="badge badge-completed">Completed</span></div>
+  <div class="teams-row">
+    <div class="team"><span class="dot-flag">A.</span>A. Voss</div>
+    <div class="score">3 &ndash; 1</div>
+    <div class="team" style="justify-content:flex-end; text-align:right;">K. Osei<span class="dot-flag">K.</span></div>
+  </div>
+  <div style="font-family:var(--mono); font-size:12.5px; color:var(--text-dim);">A. Voss won</div>
+  <div class="match-meta">
+    <span>Tennis</span><span>Jul 28, 2026</span><span>—</span><span>Centre Court, Wimbledon</span>
+  </div>
+</div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="container dash-grid">
+    <div>
+      <div class="section-head"><div><div class="eyebrow real">Standings</div><h2>Points Table</h2></div></div>
+      <div class="table-wrap"><table>
+  <thead><tr><th>Rank</th><th>Player</th><th>Matches</th><th>Wins</th><th>Losses</th><th>Points</th></tr></thead>
+  <tbody><tr>
+      <td class="rank top">#1</td>
+      <td><strong class="name">N. Kessler</strong></td>
+      <td>24</td>
+      <td class="w">19</td>
+      <td class="l">5</td>
+      <td class="rank">38</td>
+    </tr><tr>
+      <td class="rank">#2</td>
+      <td><strong class="name">A. Voss</strong></td>
+      <td>23</td>
+      <td class="w">17</td>
+      <td class="l">6</td>
+      <td class="rank">34</td>
+    </tr><tr>
+      <td class="rank">#3</td>
+      <td><strong class="name">M. Lindqvist</strong></td>
+      <td>22</td>
+      <td class="w">16</td>
+      <td class="l">6</td>
+      <td class="rank">32</td>
+    </tr><tr>
+      <td class="rank">#4</td>
+      <td><strong class="name">D. Herrera</strong></td>
+      <td>23</td>
+      <td class="w">15</td>
+      <td class="l">8</td>
+      <td class="rank">30</td>
+    </tr><tr>
+      <td class="rank">#5</td>
+      <td><strong class="name">K. Osei</strong></td>
+      <td>21</td>
+      <td class="w">14</td>
+      <td class="l">7</td>
+      <td class="rank">28</td>
+    </tr></tbody>
+</table></div>
+    </div>
+    <div class="side-stack">
+      <div class="panel"><h3>Current Tournament</h3>
+      <p style="font-family:var(--display); font-weight:700; font-size:18px; margin-bottom:8px;">Grand Slam Series — Cascade Open</p>
+      <div class="list-row"><span class="l-name">Status</span><span class="badge badge-live"><span class="pulse"></span>Live</span></div>
+      <div class="list-row"><span class="l-name">Window</span><span class="l-val">Aug 8, 2026 – Aug 24, 2026</span></div>
+      <div class="list-row"><span class="l-name">Entrants</span><span class="l-val">32</span></div>
+      <div class="list-row"><span class="l-name">Prize Pool</span><span class="l-val">$3,500,000</span></div>
+      <div class="list-row"><span class="l-name">Location</span><span class="l-val">Melbourne, AUS</span></div>
+    </div>
+      <div class="panel"><h3>Top Players</h3><div class="list-row"><span class="l-name">#1 N. Kessler</span><span class="l-val">38 pts</span></div><div class="list-row"><span class="l-name">#2 A. Voss</span><span class="l-val">34 pts</span></div><div class="list-row"><span class="l-name">#3 M. Lindqvist</span><span class="l-val">32 pts</span></div><div class="list-row"><span class="l-name">#4 D. Herrera</span><span class="l-val">30 pts</span></div><div class="list-row"><span class="l-name">#5 K. Osei</span><span class="l-val">28 pts</span></div></div>
+      <div class="panel"><h3>Top Players</h3><div class="list-row"><span class="l-name">#1 N. Kessler</span><span class="l-val">228 W</span></div><div class="list-row"><span class="l-name">#2 A. Voss</span><span class="l-val">204 W</span></div></div>
+      <div class="panel"><h3>Tour Statistics</h3><div class="list-row"><span class="l-name">Avg. match duration</span><span class="l-val">2h 14m</span></div><div class="list-row"><span class="l-name">Aces per match (avg)</span><span class="l-val">9.3</span></div><div class="list-row"><span class="l-name">First-serve win rate</span><span class="l-val">71%</span></div></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-about">
+      <a href="index.html" class="brand" style="font-size:19px;"><span class="mark"></span>Sport<span class="sphere">Sphere</span></a>
+      <p>One platform for every game — real sports and esports, tracked side by side from fixtures to final standings.</p>
+    </div>
+    <div><h5>Quick Links</h5><ul><li><a href="index.html">Home</a></li><li><a href="tournaments.html">Tournaments</a></li><li><a href="matches.html">Matches</a></li><li><a href="leaderboard.html">Leaderboard</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><h5>Sports</h5><ul><li><a href="cricket.html">Cricket</a></li><li><a href="football.html">Football</a></li><li><a href="basketball.html">Basketball</a></li><li><a href="tennis.html">Tennis</a></li><li><a href="badminton.html">Badminton</a></li></ul></div>
+    <div><h5>Esports</h5><ul><li><a href="freefire.html">Free Fire</a></li><li><a href="pubg.html">PUBG Mobile</a></li><li><a href="callofduty.html">Call of Duty</a></li><li><a href="clashofclans.html">Clash of Clans</a></li><li><a href="valorant.html">Valorant</a></li></ul></div>
+    <div><h5>Contact</h5><ul>
+      <li>support@sportsphere.example</li>
+      <li>+1 (555) 019-2044</li>
+      <li>Coimbatore, Tamil Nadu, IN</li>
+    </ul>
+    <div class="social-row">
+      <a href="#" aria-label="X / Twitter">X</a>
+      <a href="#" aria-label="Instagram">IG</a>
+      <a href="#" aria-label="YouTube">YT</a>
+      <a href="#" aria-label="Discord">DC</a>
+    </div></div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 SportSphere. All rights reserved.</span>
+    <span>Built for the love of every game — real and virtual.</span>
+  </div>
+</footer>
+</body>
+</html>
